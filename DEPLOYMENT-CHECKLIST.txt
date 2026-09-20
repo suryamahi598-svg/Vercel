@@ -1,0 +1,8 @@
+1. GitHub: new repo; upload all files at repo root.
+2. Vercel: Import repo.
+3. Settings -> Environment Variables -> OPENAI_API_KEY -> Production + Preview.
+4. Redeploy.
+5. If URL shows Vercel login, check Security -> Deployment Protection; use a public production configuration.
+6. Test prompt generation.
+7. Test reference-image editing.
+DO NOT share your API key.
